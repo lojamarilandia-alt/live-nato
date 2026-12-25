@@ -92,13 +92,15 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 <style>
 .shop{background:var(--ink);color:#fff;padding-block:clamp(44px,6vw,80px)}
 .shop p{margin-top:12px}.shop p a{color:#fff;font-weight:700;text-underline-offset:4px;display:inline-block;padding:10px 18px 10px 0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}.top video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#000;cursor:pointer}@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}}
 .pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .pics img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
 @media(max-width:720px){.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 </style>
 <section class="shop" id="loja"><div class="in">
-  <h2>Escolha seu piso com quem tem loja de verdade</h2>
-  <p>Nato Porcelanato, Outlet dos Pisos. Rodovia MG-040, 700, Sarzedo, na Grande BH. Mais de 12 mil pessoas já seguem a Nato no Facebook.</p>
+  <div class="top"><div><h2>Escolha seu piso com quem tem loja de verdade</h2>
+  <p>Nato Porcelanato, Outlet dos Pisos. Rodovia MG-040, 700, Sarzedo, na Grande BH. Mais de 12 mil pessoas já seguem a Nato no Facebook.</p></div>
+  <video id="tour" muted loop playsinline preload="none" poster="loja.jpg" tabindex="0" aria-label="Passeio pelo showroom da loja. Toque para pausar ou continuar."><source src="loja.mp4" type="video/mp4"></video></div>
   <div class="pics">
     <img src="foto1.jpg" alt="Parede do showroom com porcelanatos expostos" width="900" height="1200" loading="lazy">
     <img src="foto2.jpg" alt="Painel de porcelanato preto com traços dourados" width="900" height="1200" loading="lazy">
@@ -131,7 +133,7 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 <style>
 .end{background:var(--red);color:#fff;text-align:center;padding-block:clamp(48px,6vw,84px)}
 .end p{margin:14px auto 24px;max-width:32em}.end .btn{background:#fff;color:var(--deep)}
-footer{padding:26px 0 110px;font-size:14px;text-align:center}
+footer{padding:26px 0 110px;font-size:14px;text-align:center}footer a{color:inherit;display:inline-block;padding:12px 0;text-decoration:none}footer a:hover{text-decoration:underline}
 .bar{position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 20px #0003;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
 .bar.on{transform:none;visibility:visible}.bar .btn{width:100%;min-height:54px;background:var(--red);color:#fff}
 @media(min-width:721px){.bar{display:none}footer{padding-bottom:26px}}
@@ -142,7 +144,7 @@ footer{padding:26px 0 110px;font-size:14px;text-align:center}
   <a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a>
 </div></section>
 </main>
-<footer class="in">Nato Porcelanato, Outlet dos Pisos. Sarzedo, MG.</footer>
+<footer class="in">Nato Porcelanato, Outlet dos Pisos. Sarzedo, MG.<br><a href="https://api.whatsapp.com/send?phone=5531972693879&amp;text=Ol%C3%A1!%20Vi%20o%20site%20da%20Nato%20Porcelanato%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener nofollow">Site criado e desenvolvido por <b>Carraro Design</b> · WhatsApp (31) 97269-3879</a></footer>
 <div class="bar" id="bar"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a></div>
 <style>
 dialog{border:0;padding:0;margin:auto;width:min(440px,calc(100% - 24px));max-height:calc(100% - 24px);border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 24px 70px #0008}
@@ -224,6 +226,17 @@ dialog .btn{width:100%;margin-top:20px;border:0;background:var(--red);color:#fff
   const keep=()=>({v:ids.map(i=>$(i).value),c:$('aceite').checked,o:$('dlg').open});
   if(hot?.snapshot)hot.snapshot(keep);
   if(hot?.ready)hot.ready(d=>{if(d?.v){ids.forEach((i,k)=>$(i).value=d.v[k]||'');$('aceite').checked=!!d.c;if(d.o)$('dlg').showModal()}});
+}
+</script>
+<script>
+{
+  // Vídeo da loja: toca sem som quando aparece na tela; toque pausa.
+  const v=document.getElementById('tour');let off=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const play=()=>v.play().catch(()=>{});
+  const flip=()=>{off=!v.paused;off?v.pause():play()};
+  v.addEventListener('click',flip);
+  v.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+  new IntersectionObserver(([e])=>{e.isIntersecting&&!off?play():v.pause()},{threshold:.4}).observe(v);
 }
 </script>
 </body>
