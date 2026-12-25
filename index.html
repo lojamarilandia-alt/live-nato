@@ -113,7 +113,7 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 <style>
 .who{padding-block:clamp(44px,6vw,80px)}
 .who .lead{margin-top:14px;max-width:38em;font-size:19px}
-.dia{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:12px;margin-top:28px}@media(max-width:720px){.dia{aspect-ratio:4/3}}
+.dia{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}.dia img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px}@media(max-width:720px){.dia{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 .who h3{font:800 22px/1.3 Montserrat,Arial,sans-serif;margin:44px 0 0}
 .who ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .who li{border-top:4px solid var(--red);padding-top:14px}
@@ -123,7 +123,13 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 <section class="who" id="quem"><div class="in">
   <h2>Nato Porcelanato: 10 anos de história</h2>
   <p class="lead">Somos um outlet de pisos em Sarzedo, na Grande BH. Há 10 anos vendemos porcelanato e cerâmica no atacado e no varejo, para quem constrói, reforma ou trabalha com obra.</p>
-  <img class="dia" src="patio.jpg" alt="Pessoas andando pelo pátio da loja, entre pilhas de piso" width="1320" height="660" loading="lazy">
+  <h3>A loja no dia a dia</h3>
+  <div class="dia">
+    <img src="cliente1.jpg" alt="Cliente sendo atendido na mesa do showroom" width="660" height="880" loading="lazy">
+    <img src="cliente2.jpg" alt="Clientes e equipe conversando na entrada da loja" width="870" height="1160" loading="lazy">
+    <img src="cliente3.jpg" alt="Casal olhando os pisos expostos na loja" width="620" height="826" loading="lazy">
+    <img src="cliente4.jpg" alt="Pessoas andando pelo pátio da loja, entre pilhas de piso" width="620" height="826" loading="lazy">
+  </div>
   <h3>No que a gente acredita</h3>
   <ul>
     <li><strong>Piso bonito é para todo mundo</strong>Trabalhamos como outlet para mais famílias terem porcelanato em casa.</li>
