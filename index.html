@@ -34,35 +34,61 @@ a:focus-visible,button:focus-visible{outline:3px solid #161616;outline-offset:3p
 </head>
 <body>
 <style>
-.hero{background:linear-gradient(160deg,var(--red),var(--deep));color:#fff}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(22px,4vw,52px)}
-.logo{width:84px;height:auto;border-radius:10px;margin-bottom:22px}
-.when{font-weight:800;font-size:18px;margin-bottom:12px}
-h1{font-size:clamp(36px,5.3vw,62px)}
-.lead{font-size:18px;margin:16px 0 24px;max-width:34em}
-.hero .btn{background:#fff;color:var(--deep);box-shadow:0 8px 24px #0004}
+.hero{background:linear-gradient(180deg,var(--red),var(--deep));color:#fff}
+.ban{position:relative;max-width:1400px;margin:auto}
+.ban>.f{width:100%;height:clamp(320px,92vw,440px);object-fit:cover;object-position:50% 40%;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+.msg{position:relative;margin-top:-96px;padding:0 20px 34px;text-align:center}
+.when{display:inline-block;background:#fff;color:var(--ink);font-weight:800;font-size:17px;line-height:1.3;padding:9px 16px;border-radius:10px;margin-bottom:12px}
+h1 span{display:table;margin:0 auto;padding:.1em .3em .14em;border-radius:12px;line-height:1.08}
+h1{font-size:clamp(28px,9.9vw,60px);white-space:nowrap}
+.lg{position:absolute;z-index:2;top:16px;left:16px;width:78px;height:auto;border-radius:10px}
+h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top:-2px;transform:rotate(-1.5deg)}
+.hero .btn{background:#fff;color:var(--deep);box-shadow:0 8px 24px #0005;margin-top:26px;width:100%;max-width:440px;min-height:66px;font-size:20px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.03)}}
 .note{font-size:15px;margin-top:12px}
-.count{display:flex;gap:10px;margin-top:26px}
-.count div{background:#0003;border-radius:10px;padding:10px 6px;width:76px;text-align:center;font-size:14px}
-.count b{display:block;font:400 30px/1.15 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
-.vid{position:relative;width:100%;max-width:330px;margin:auto}
-.vid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;box-shadow:0 20px 50px #0006;object-fit:cover}
-@media(max-width:720px){.hero .in{grid-template-columns:minmax(0,1fr)}.logo{width:66px;margin-bottom:16px}.hero .btn{width:100%}.vid{max-width:290px}.count div{flex:1;width:auto}}
+.count{display:flex;gap:10px;margin:22px auto 0;max-width:440px}
+.count div{flex:1;background:#0003;border-radius:10px;padding:8px 4px;text-align:center;font-size:14px}
+.count b{display:block;font:400 28px/1.15 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
+@media(min-width:860px){
+ .ban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;min-height:600px}
+ .ban>.f{order:2;height:100%;object-position:58% 50%;-webkit-mask:linear-gradient(90deg,#0000,#000 26%);mask:linear-gradient(90deg,#0000,#000 26%)}
+ .lg{top:28px;left:max(40px,6vw);width:92px}
+ .msg{margin:0;padding:150px 0 40px max(40px,6vw);text-align:left;z-index:1}
+ h1{font-size:clamp(52px,5.8vw,82px);white-space:nowrap}h1 span{margin-left:0}.count{margin-left:0}
+}
 </style>
-<header class="hero"><div class="in">
-  <div>
-    <img class="logo" src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375">
-    <p class="when" id="when">1ª live: quinta-feira, 21 de janeiro, às&nbsp;19h</p>
-    <h1 id="title">Mais de 30 modelos de porcelanato e cerâmica a preço de custo</h1>
-    <p class="lead" id="lead">Vai construir ou reformar? Entre no grupo do WhatsApp e receba todas as informações da live.</p>
-    <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/><path d="M8 8.5h8M8 12h5" stroke-linecap="round"/></svg>Quero participar da live</a>
-    <p class="note" id="note">Grátis, só nome e WhatsApp. Mais de 12 mil pessoas já seguem a Nato no Facebook.</p>
+<header class="hero"><div class="ban">
+  <img class="lg" src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375">
+  <img class="f" src="banner.jpg" alt="Apresentador da Nato Porcelanato no showroom da loja" width="1080" height="755" fetchpriority="high">
+  <div class="msg">
+    <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
+    <h1 id="title"><span class="a">Mais de 30 modelos</span> <span class="b">a preço de custo</span></h1>
+    <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a>
+    <p class="note" id="note">Grátis. Só nome e WhatsApp.</p>
     <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
   </div>
-  <div class="vid"><video id="video" controls playsinline preload="none" poster="capa.jpg" aria-label="Vídeo convite da live"><source src="convite.mp4" type="video/mp4"></video></div>
 </div></header>
 
 <main>
+<style>
+.how{padding-block:clamp(44px,6vw,80px)}
+.how .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.how video{width:100%;max-width:300px;margin:auto;aspect-ratio:9/16;border-radius:18px;background:#000;box-shadow:0 14px 40px #0004;object-fit:cover}
+.how ol{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:20px}
+.how li{border-top:4px solid var(--red);padding-top:14px}
+.how strong{display:block;font-size:21px;line-height:1.3}
+@media(max-width:720px){.how .in{grid-template-columns:minmax(0,1fr)}.how .v{order:0}}
+</style>
+<section class="how" id="como"><div class="in">
+  <div class="v"><video id="video" controls playsinline preload="none" poster="capa.jpg" aria-label="Vídeo convite da live"><source src="convite.mp4" type="video/mp4"></video></div>
+  <div><h2>Como participar</h2>
+  <ol>
+    <li><strong>Faça seu cadastro</strong>O convite do grupo aparece na hora.</li>
+    <li><strong>Entre no grupo do WhatsApp</strong>As informações da live chegam por lá.</li>
+    <li><strong>Assista ao vivo</strong>Quinta-feira, 21 de janeiro, às 19h.</li>
+  </ol></div>
+</div></section>
+
 <style>
 .shop{background:var(--ink);color:#fff;padding-block:clamp(44px,6vw,80px)}
 .shop p{margin-top:12px}.shop p a{color:#fff;font-weight:700;text-underline-offset:4px;display:inline-block;padding:10px 18px 10px 0}
@@ -72,7 +98,7 @@ h1{font-size:clamp(36px,5.3vw,62px)}
 </style>
 <section class="shop" id="loja"><div class="in">
   <h2>Escolha seu piso com quem tem loja de verdade</h2>
-  <p>Nato Porcelanato, Outlet dos Pisos. Rodovia MG-040, 700, Sarzedo, na Grande BH.</p>
+  <p>Nato Porcelanato, Outlet dos Pisos. Rodovia MG-040, 700, Sarzedo, na Grande BH. Mais de 12 mil pessoas já seguem a Nato no Facebook.</p>
   <div class="pics">
     <img src="foto1.jpg" alt="Parede do showroom com porcelanatos expostos" width="900" height="1200" loading="lazy">
     <img src="foto2.jpg" alt="Painel de porcelanato preto com traços dourados" width="900" height="1200" loading="lazy">
@@ -80,22 +106,6 @@ h1{font-size:clamp(36px,5.3vw,62px)}
     <img src="foto4.jpg" alt="Entrada da loja com o tapete da Nato Porcelanato" width="900" height="1200" loading="lazy">
   </div>
   <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nato+Porcelanato+Sarzedo+MG" target="_blank" rel="noopener">Ver no mapa</a><a href="https://www.instagram.com/nato_porcelanato/" target="_blank" rel="noopener">Ver o Instagram</a></p>
-</div></section>
-
-<style>
-.how{padding-block:clamp(44px,6vw,80px)}
-.how ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.how li{border-top:4px solid var(--red);padding-top:16px}
-.how strong{display:block;font-size:21px;line-height:1.3;margin-bottom:6px}
-@media(max-width:720px){.how ol{grid-template-columns:minmax(0,1fr);gap:22px}}
-</style>
-<section class="how" id="como"><div class="in">
-  <h2>Como participar</h2>
-  <ol>
-    <li><strong>Faça seu cadastro</strong>Só nome e WhatsApp. O convite do grupo aparece na hora.</li>
-    <li><strong>Receba os avisos</strong>As informações da live chegam por lá.</li>
-    <li><strong>Assista ao vivo</strong>Dia 21 de janeiro, às 19h. Veja os modelos e escolha o seu piso.</li>
-  </ol>
 </div></section>
 
 <style>
@@ -159,7 +169,7 @@ dialog .btn{width:100%;margin-top:20px;border:0;background:var(--red);color:#fff
       $('count').hidden=true;$('count').style.display='none';
       const over=now>=END;
       say('when',over?'A 1ª live já aconteceu':'A live é hoje, a partir das 19h');
-      if(over){say('title','Porcelanato e cerâmica no Outlet dos Pisos');say('lead','A live de 21 de janeiro terminou. Visite a loja em Sarzedo ou acompanhe as novidades no Instagram.');
+      if(over){say('title','Obrigado por participar');$('title').style.whiteSpace='normal';
         $('como').hidden=true;$('final').hidden=true;$('bar').hidden=true;$('note').hidden=true;
         $('cta').href='https://www.instagram.com/nato_porcelanato/';$('cta').textContent='Ver o Instagram da Nato';clearInterval(timer)}
     }
