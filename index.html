@@ -27,6 +27,7 @@ h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.1;margin
 h2{font-size:clamp(30px,4.6vw,46px)}p{margin:0}img,video{display:block;max-width:100%}
 .in{max-width:1120px;margin:auto;padding-inline:max(20px,4vw)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:14px 28px;border-radius:12px;font-weight:800;font-size:18px;text-decoration:none;text-align:center;line-height:1.2}
+button.btn{border:0;font-family:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
 .btn svg{width:26px;height:26px;flex:none}
 a:focus-visible,button:focus-visible{outline:3px solid #161616;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -63,7 +64,7 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
   <div class="msg">
     <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
     <h1 id="title"><span class="a">Mais de 30 modelos</span> <span class="b">a preço de custo</span></h1>
-    <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a>
+    <button type="button" class="btn go" id="cta">Quero participar da live</button>
     <p class="note" id="note">Grátis. Só nome e WhatsApp.</p>
     <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
   </div>
@@ -151,13 +152,14 @@ footer{padding:26px 0 110px;font-size:14px;text-align:center}footer a{color:inhe
 <section class="end" id="final"><div class="in">
   <h2 id="endt">Entre no grupo e não perca</h2>
   <p id="endp">21 de janeiro, às 19h. Mais de 30 modelos a preço de custo.</p>
-  <a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a>
+  <button type="button" class="btn go">Quero participar da live</button>
 </div></section>
 </main>
 <footer class="in">Nato Porcelanato, Outlet dos Pisos. Sarzedo, MG.<br><a href="https://api.whatsapp.com/send?phone=5531972693879&amp;text=Ol%C3%A1!%20Vi%20o%20site%20da%20Nato%20Porcelanato%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener nofollow">Site criado e desenvolvido por <b>Carraro Design</b> · WhatsApp (31) 97269-3879</a></footer>
-<div class="bar" id="bar"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Quero participar da live</a></div>
+<div class="bar" id="bar"><button type="button" class="btn go">Quero participar da live</button></div>
 <style>
 dialog{border:0;padding:0;margin:auto;width:min(440px,calc(100% - 24px));max-height:calc(100% - 24px);border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 24px 70px #0008}
+dialog.fixo{position:fixed;inset:12px 0 auto;z-index:99;box-shadow:0 0 0 200vmax #000a}
 dialog::backdrop{background:#000a}
 dialog .box{padding:24px;position:relative}
 dialog h2{font-size:30px;padding-right:44px}
@@ -203,7 +205,7 @@ dialog .btn{width:100%;margin-top:20px;border:0;background:var(--red);color:#fff
       say('when',over?'A 1ª live já aconteceu':'A live é hoje, a partir das 19h');
       if(over){say('title','Obrigado por participar');$('title').style.whiteSpace='normal';
         $('como').hidden=true;$('final').hidden=true;$('bar').hidden=true;$('note').hidden=true;
-        $('cta').href='https://www.instagram.com/nato_porcelanato/';$('cta').textContent='Ver o Instagram da Nato';clearInterval(timer)}
+        $('cta').textContent='Ver o Instagram da Nato';clearInterval(timer)}
     }
   };
   const timer=setInterval(tick,1000);tick();
@@ -215,8 +217,10 @@ dialog .btn{width:100%;margin-top:20px;border:0;background:var(--red);color:#fff
   const FORM='https://docs.google.com/forms/d/e/1FAIpQLScydDTXn6qpQf19mQImBeMfIYb8y4AOQXCPj6d0EgUL4xvWLg/formResponse';
   const de=(new URLSearchParams(location.search).get('de')||'pagina').replace(/[^\w-]/g,'').slice(0,30);
   const digits=()=>{let n=$('zap').value.replace(/\D/g,'');if(n.length>11&&n.startsWith('55'))n=n.slice(2);return n};
-  document.querySelectorAll('a.go').forEach(a=>a.addEventListener('click',e=>{if(Date.now()>=END||!$('dlg').showModal)return;e.preventDefault();$('dlg').showModal()}));
-  $('fechar').addEventListener('click',()=>$('dlg').close());
+  // O link do grupo só aparece depois do cadastro.
+  const abrir=()=>{const g=$('dlg');if(g.open)return;try{g.showModal()}catch{g.setAttribute('open','');g.classList.add('fixo')}};
+  document.querySelectorAll('.go').forEach(a=>a.addEventListener('click',()=>{if(Date.now()>=END)window.open('https://www.instagram.com/nato_porcelanato/','_blank','noopener');else abrir()}));
+  $('fechar').addEventListener('click',()=>{try{$('dlg').close()}catch{$('dlg').removeAttribute('open')}});
   $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
   $('zap').addEventListener('blur',()=>{const n=digits();if(/^\d{10,11}$/.test(n))$('zap').value=`(${n.slice(0,2)}) ${n.slice(2,-4)}-${n.slice(-4)}`});
   $('nome').addEventListener('input',()=>$('e1').hidden=true);$('zap').addEventListener('input',()=>$('e2').hidden=true);
