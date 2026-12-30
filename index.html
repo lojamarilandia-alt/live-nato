@@ -34,28 +34,31 @@ a:focus-visible,input:focus-visible,summary:focus-visible,.dia:focus-visible{out
 
 .hero{padding:0;position:relative;overflow:hidden;color:#fff;background:radial-gradient(90% 60% at 50% 0,#7d0d13 0,#2a0709 52%,var(--ink) 100%)}
 .ban{max-width:1240px;margin:auto;padding:14px 20px 34px;text-align:center;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center}
-.lg{width:54px;height:auto;border-radius:9px;margin-bottom:8px}
+.lg{width:44px;height:auto;border-radius:8px}@media(max-width:899px){.ban{grid-template-columns:44px minmax(0,1fr);column-gap:12px;align-items:center}.ban>*{grid-column:1/-1}.ban>.lg{grid-column:1}.ban>.when{grid-column:2;justify-self:start;margin:0;white-space:nowrap;font-size:14px}.ban>h1{margin-top:6px}}
 .when{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:15px;line-height:1.3;margin-bottom:10px}
-.when::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b44;animation:vivo 1.6s ease-out infinite}
+.when::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#ff3b44;animation:vivo 1.6s ease-out infinite}
 @keyframes vivo{0%{box-shadow:0 0 0 0 #ff3b44aa}100%{box-shadow:0 0 0 12px #ff3b4400}}
 h1{font-size:clamp(33px,11.3vw,74px);line-height:1.17}h1 span{display:block}h1 .b{color:var(--sun)}
 .lead{font-size:16px;line-height:1.45;margin-top:10px;max-width:27em}
-.stage{--w:118px;--r:205px;position:relative;height:262px;margin:12px -20px 4px;perspective:900px;perspective-origin:50% 22%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,#0000,#000 10% 90%,#0000);mask:linear-gradient(90deg,#0000,#000 10% 90%,#0000)}
-.stage:active{cursor:grabbing}
-.ring{position:absolute;left:50%;top:14px;width:0;height:0;transform-style:preserve-3d;transform:translateZ(calc(var(--r)*-1)) rotateY(var(--a,0deg))}
-.slab{position:absolute;left:calc(var(--w)/-2);top:0;width:var(--w);height:calc(var(--w)*1.5);transform-style:preserve-3d;transform:rotateY(calc(var(--i)*45deg)) translateZ(var(--r))}
-.slab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:3px;pointer-events:none}
-.slab i{position:absolute;inset:0;border-radius:3px;background:linear-gradient(115deg,#fff0 38%,#ffffff59 48%,#fff0 58%) no-repeat;background-size:300% 100%;background-position:calc(var(--g,0)*1%) 0}
-.slab .rf{top:calc(100% + 5px);transform:scaleY(-1);opacity:.3;-webkit-mask:linear-gradient(#0000 55%,#000);mask:linear-gradient(#0000 55%,#000)}
-
+.sala{width:100%;margin:12px 0 16px}
+.tela3{position:relative;aspect-ratio:900/622;border-radius:16px;overflow:hidden;background:#2a2320;box-shadow:0 22px 60px #000a;isolation:isolate}
+.tela3 img,.novo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.novo{background-size:cover;clip-path:inset(0 100% 0 0)}
+.novo.vai{animation:passa .85s cubic-bezier(.6,0,.2,1) forwards}@keyframes passa{to{clip-path:inset(0 0 0 0)}}
+.tela3::after{content:"";position:absolute;top:0;bottom:0;width:4px;left:0;background:#fff;box-shadow:0 0 26px 7px #ffd21fcc;opacity:0;z-index:3}.tela3.troca::after{animation:raio .85s cubic-bezier(.6,0,.2,1)}@keyframes raio{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.cob{position:absolute;inset:0;z-index:2;-webkit-mask:url(chao.png) 0 0/100% 100%;mask:url(chao.png) 0 0/100% 100%;background:linear-gradient(100deg,#1b1212 30%,#7a1a20 50%,#1b1212 70%) 0 0/300% 100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:34%;line-height:1.2;text-align:center;opacity:0;transition:opacity .5s;pointer-events:none;animation:brilha 3.5s linear infinite}@keyframes brilha{from{background-position:150% 0}to{background-position:-150% 0}}
+.cob svg{width:clamp(24px,6.500vw,38px);color:var(--sun)}.cob b{font:400 clamp(27px,8vw,44px)/1.15 Anton,Impact,sans-serif;color:var(--sun)}.cob span{font-weight:800;font-size:clamp(14px,3.900vw,18px)}.fechado .cob{opacity:1}
+.nome{position:absolute;z-index:4;left:12px;top:12px;background:#0f0b0bd9;border-radius:8px;padding:5px 11px;font-weight:800;font-size:14px}.fechado .nome{display:none}
+.dica{font-weight:800;font-size:15px;margin:10px 0 9px;position:relative;z-index:1}
+.cores{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}.cor{position:relative;aspect-ratio:1;padding:0;border:0;border-radius:11px;overflow:hidden;cursor:pointer;background:#333;box-shadow:inset 0 0 0 1px #ffffff40;transition:transform .2s}.cor img{width:100%;height:100%;object-fit:cover}
+.cor[aria-pressed=true]{transform:translateY(-4px);outline:3px solid #fff;outline-offset:2px}.cor:focus-visible{outline:3px solid #6aa0ff;outline-offset:2px}
+.z27{background:var(--sun);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-family:inherit;overflow:visible;animation:cha 2s ease-out infinite}@keyframes cha{0%{box-shadow:0 0 0 0 #ffd21fb0}100%{box-shadow:0 0 0 13px #ffd21f00}}.z27 svg{width:40%}.z27 b{font:400 clamp(13px,3.700vw,19px)/1 Anton,Impact,sans-serif}
 .hero .btn{box-shadow:0 10px 34px #25d36655;animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.03)}}
 .note{font-size:14px;margin-top:10px}
-@media(max-width:899px){.stage{--w:96px!important;--r:168px!important;height:200px!important;width:calc(100% + 40px)}h1{white-space:nowrap}}
 @media(min-width:900px){
  .hero{background:radial-gradient(60% 90% at 74% 20%,#8d0f16 0,#2a0709 55%,var(--ink) 100%)}
  .ban{grid-template-columns:minmax(0,520px) minmax(0,1fr);grid-template-rows:1fr auto auto auto auto auto 1fr;column-gap:20px;min-height:min(700px,92vh);padding:36px 40px;text-align:left}
  .ban>*{grid-column:1;justify-self:start}.lg{width:86px;margin:0 0 18px;align-self:end}.lead{font-size:18px;margin:14px 0 24px}h1{font-size:66px;white-space:nowrap}
- .ban .stage{--w:200px;--r:340px;grid-column:2;grid-row:1/-1;justify-self:stretch;align-self:center;height:500px;margin:0;perspective:1300px}.ring{top:50px!important}
+ .ban .sala{grid-column:2;grid-row:1/-1;align-self:center;justify-self:stretch;margin:0}.cores{gap:12px;max-width:560px;margin:auto}.dica{text-align:center}
 }
 
 .cat{background:#fff}.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px;perspective:1400px}
@@ -92,15 +95,6 @@ input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(
 .eco{margin-top:26px;font-weight:800;font-size:19px;line-height:1.3}.eco b{display:block;font:400 clamp(54px,14vw,86px)/1.1 Anton,Impact,sans-serif;color:var(--red);font-variant-numeric:tabular-nums}
 
 .gru{background:linear-gradient(170deg,#b3121a,#6d0b11);color:#fff}
-.sec{background:var(--ink);color:#fff;text-align:center;overflow:hidden}.sec .sub{margin-inline:auto}
-.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2.4vw,26px);max-width:760px;margin:34px auto 0;perspective:1300px}
-.seg{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;aspect-ratio:2/3;animation:flu 5s ease-in-out infinite;animation-delay:calc(var(--k)*-1.6s)}@keyframes flu{50%{transform:translateY(-9px) rotateY(9deg)}}
-.gira{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.3,.5,1)}.seg[aria-expanded=true] .gira{transform:rotateY(180deg)}
-.fr,.vr{position:absolute;inset:0;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px 6px;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden;line-height:1.25}
-.fr{background:linear-gradient(150deg,#4b4444,#231d1d 55%,#3a3232);box-shadow:inset 0 0 0 1px #ffffff2b,0 18px 40px #0009}.fr::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,#fff0 42%,#ffffff4d 50%,#fff0 58%) no-repeat;background-size:300% 100%;animation:luz 4s linear infinite;animation-delay:calc(var(--k)*.5s)}@keyframes luz{0%{background-position:130% 0}60%,100%{background-position:-40% 0}}
-.vr{background:var(--sun);color:var(--ink);transform:rotateY(180deg)}.fr svg{width:clamp(34px,9vw,58px);color:var(--sun)}
-.seg b{font:400 clamp(17px,4.900vw,27px)/1.18 Anton,Impact,sans-serif}.seg em{font-style:normal;font-size:clamp(12px,3.1vw,15px);font-weight:700}
-.seg:focus-visible{outline:3px solid var(--sun);outline-offset:4px;border-radius:12px}
 .aju{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;border-radius:20px 20px 0 0;background:#fff;color:var(--ink)}.aju::backdrop{background:#000a}.aju>div{padding:24px 20px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:12px;text-align:center}.aju h2{font-size:29px}
 .aju button{font:inherit;font-weight:800;min-height:54px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.aju button.x{border:0;min-height:44px;text-decoration:underline}
 @media(min-width:720px){.aju{margin:auto;border-radius:20px}}
@@ -131,7 +125,7 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
 .bar{position:fixed;z-index:9;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 20px #0003;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
 .bar.on{transform:none;visibility:visible}.bar .btn{min-height:54px;max-width:none}
 @media(min-width:721px){.bar{display:none}}
-.fim .sec,.fim .cat,.fim .preco,.fim .conta,.fim .gru,.fim .end,.fim .bar{display:none}
+.fim .cat,.fim .preco,.fim .conta,.fim .gru,.fim .end,.fim .bar{display:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -140,17 +134,18 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
   <img class="lg" src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375">
   <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
   <h1 id="title"><span>Lançamentos 2027</span> <span class="b">só no grupo</span></h1>
-  <p class="lead" id="lead">Pisos novos e ofertas exclusivas, de primeira mão, no seu WhatsApp. O público geral só vê no dia 21.</p>
-  <div class="stage" id="stage" role="img" aria-label="Vitrine giratória com oito estilos de piso"><div class="ring" id="ring"><div class="slab" style="--i:0"><img src="piso-dourado.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-dourado.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:1"><img src="piso-preto.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-preto.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:2"><img src="piso-carrara.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-carrara.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:3"><img src="piso-cobre.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-cobre.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:4"><img src="piso-verde.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-verde.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:5"><img src="piso-calacata.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-calacata.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:6"><img src="piso-marrom.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-marrom.jpg?v=2" alt="" width="400" height="600"></div><div class="slab" style="--i:7"><img src="piso-cinza.jpg?v=2" alt="" width="400" height="600"><i></i><img class="rf" src="piso-cinza.jpg?v=2" alt="" width="400" height="600"></div></div></div>
+  <p class="lead" id="lead">Veja antes, com ofertas exclusivas. O público geral só vê no dia 21.</p>
+  <div class="sala" id="sala">
+    <div class="tela3" id="tela3"><img class="base" id="base" src="sala-gran-calacata.jpg" alt="Sala com o piso escolhido" width="900" height="622" fetchpriority="high"><div class="novo" id="novo" aria-hidden="true"></div>
+      <div class="cob" id="cob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Piso 2027</b><span>Só aparece no grupo</span></div>
+      <p class="nome" id="nome" aria-live="polite">Gran Calacata</p></div>
+    <p class="dica">Toque e troque o piso da sala</p>
+    <div class="cores" role="group" aria-label="Escolha o piso"><button type="button" class="cor" data-p="gran-calacata" data-n="Gran Calacata" aria-pressed="true" aria-label="Piso Gran Calacata"><img src="cor-gran-calacata.jpg" alt="" width="132" height="132"></button><button type="button" class="cor" data-p="marmo-nero" data-n="Marmo Nero" aria-pressed="false" aria-label="Piso Marmo Nero"><img src="cor-marmo-nero.jpg" alt="" width="132" height="132"></button><button type="button" class="cor" data-p="r7018" data-n="Deck R7018" aria-pressed="false" aria-label="Piso Deck R7018"><img src="cor-r7018.jpg" alt="" width="132" height="132"></button><button type="button" class="cor" data-p="calacata-gold" data-n="Calacata Gold" aria-pressed="false" aria-label="Piso Calacata Gold"><img src="cor-calacata-gold.jpg" alt="" width="132" height="132"></button><button type="button" class="cor" data-p="matte-montreal" data-n="Matte Montreal" aria-pressed="false" aria-label="Piso Matte Montreal"><img src="cor-matte-montreal.jpg" alt="" width="132" height="132"></button><button type="button" class="cor" data-p="onix-gold" data-n="Ônix Gold" aria-pressed="false" aria-label="Piso Ônix Gold"><img src="cor-onix-gold.jpg" alt="" width="132" height="132"></button><button type="button" class="cor z27" data-p="2027" data-n="" aria-pressed="false" aria-label="Piso 2027, só no grupo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>2027</b></button></div>
+  </div>
   <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a>
   <p class="note" id="note"><b id="falta">Faltam poucos dias.</b> Sem cadastro, é só tocar e entrar.</p>
 </div></header>
 <main>
-<section class="sec" id="segredo"><div class="in">
-  <h2>O que está escondido aqui?</h2>
-  <p class="sub">Os pisos novos de 2027. Até a live, a Nato só mostra no grupo.</p>
-  <div class="segs"><button type="button" class="seg" aria-expanded="false" style="--k:0"><span class="gira"><span class="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Lançamento 2027</b><em>Toque aqui</em></span><span class="vr"><b>Esse só no grupo</b><em>Toque de novo e entre para ver</em></span></span></button><button type="button" class="seg" aria-expanded="false" style="--k:1"><span class="gira"><span class="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Lançamento 2027</b><em>Toque aqui</em></span><span class="vr"><b>Esse só no grupo</b><em>Toque de novo e entre para ver</em></span></span></button><button type="button" class="seg" aria-expanded="false" style="--k:2"><span class="gira"><span class="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Lançamento 2027</b><em>Toque aqui</em></span><span class="vr"><b>Esse só no grupo</b><em>Toque de novo e entre para ver</em></span></span></button></div>
-</div><div class="in mid"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div></section>
 <section class="gru" id="grupo"><div class="in duo">
   <div><h2>Não vai para o Instagram. Vai para o grupo.</h2>
     <p class="sub">Até a live, os lançamentos de 2027 e as ofertas exclusivas chegam somente no grupo.</p>
@@ -235,13 +230,11 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
   const DE=49.9, POR=29.9, rs=n=>'R$ '+Math.round(n).toLocaleString('pt-BR'), r=$('m2');
   const conta=()=>{const m=+r.value;$('mo').textContent=m+' m²';$('v1').textContent=rs(m*DE);$('v2').textContent=rs(m*POR);$('eco').textContent=rs(m*(DE-POR));r.style.setProperty('--p',(m-10)/1.9+'%')};
   r.addEventListener('input',conta);conta();
-  // Lançamentos escondidos: o toque vira a peça.
-  document.querySelectorAll('.seg').forEach(b=>b.addEventListener('click',()=>{if(b.getAttribute('aria-expanded')==='true')return document.querySelector('#segredo .btn').click();b.setAttribute('aria-expanded',true);conta1('peca-escondida')}));
   // Contagem sem dados pessoais: vai para a planilha 'Cadastro da Live' (coluna Origem).
   const FORM='https://docs.google.com/forms/d/e/1FAIpQLScydDTXn6qpQf19mQImBeMfIYb8y4AOQXCPj6d0EgUL4xvWLg/formResponse';
   const de=(new URLSearchParams(location.search).get('de')||'direto').replace(/[^\w-]/g,'').slice(0,30), feito={};
   const conta1=t=>{if(feito[t]||location.hostname!=='natoporcelanato.com.br')return;feito[t]=1;
-    try{fetch(FORM,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({'entry.1184250873':t==='visita'?'VISITA':t==='peca-escondida'?'TOQUE NA PEÇA':'CLIQUE NO GRUPO','entry.2114225043':'-','entry.703132277':t,'entry.233449665':de})}).catch(()=>{})}catch{}};
+    try{fetch(FORM,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({'entry.1184250873':t==='visita'?'VISITA':t.startsWith('sala')?'TROCOU O PISO':'CLIQUE NO GRUPO','entry.2114225043':'-','entry.703132277':t,'entry.233449665':de})}).catch(()=>{})}catch{}};
   setTimeout(()=>{if(document.visibilityState==='visible')conta1('visita')},2500);
   // Clique no grupo: conta, e se a tela não sair daqui, oferece copiar o link.
   const LINK='https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ';let sai=0;
@@ -252,31 +245,34 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
   $('fec').addEventListener('click',()=>$('aju').close());
   $('cop').addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(LINK);ok=true}catch{const t=document.createElement('textarea');t.value=LINK;$('aju').append(t);t.select();try{ok=document.execCommand('copy')}catch{}t.remove()}$('cop').textContent=ok?'Link copiado! Agora cole no WhatsApp':LINK});
   const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  // Vitrine 3D: gira sozinha, e o dedo ou o mouse também giram.
-  const st=$('stage'),ring=$('ring'),sl=[...ring.children];
-  let a=-12,v=calmo?0:.22,x0=null,vis=true,raf=0,last=0;
-  const draw=()=>{
-    ring.style.setProperty('--a',a+'deg');
-    sl.forEach((e,i)=>{const c=Math.cos((a+i*45)*Math.PI/180),k=Math.sin((a+i*45)*Math.PI/180);
-      e.style.filter=`brightness(${(.62+.46*Math.max(-.6,c)).toFixed(3)})`;e.style.setProperty('--g',(50+k*90).toFixed(1))});
+  // Sala: troca o piso com um toque. Sozinha, mostra um por um até a pessoa mexer.
+  const sala=$('sala'),tela=$('tela3'),base=$('base'),novo=$('novo'),cores=[...sala.querySelectorAll('.cor')];
+  let atual=0,ocup=false,fila=null,mexeu=false,vis=true;
+  const troca=async(i,suj)=>{
+    if(suj){mexeu=true;clearInterval(auto)}
+    if(ocup){fila=[i,suj];return} if(i===atual)return;
+    const b=cores[i],p=b.dataset.p;ocup=true;
+    if(p==='2027')tela.classList.add('fechado');
+    else{const src='sala-'+p+'.jpg',im=new Image();im.src=src;try{await im.decode()}catch{}
+      tela.classList.remove('fechado');
+      if(calmo)base.src=src;
+      else{novo.style.backgroundImage='url('+src+')';novo.classList.add('vai');tela.classList.remove('troca');void tela.offsetWidth;tela.classList.add('troca');
+        await new Promise(k=>setTimeout(k,880));base.src=src;try{await base.decode()}catch{}novo.classList.remove('vai')}
+      $('nome').textContent=b.dataset.n}
+    cores.forEach((c,k)=>c.setAttribute('aria-pressed',k===i));atual=i;ocup=false;
+    if(suj)conta1(p==='2027'?'sala-2027':'sala-troca');
+    if(fila){const f=fila;fila=null;troca(...f)}
   };
-  const loop=t=>{raf=0;const dt=Math.min(3,(t-last)/16.7||1);last=t;
-    if(x0===null){a+=v*dt;v+=((calmo?0:.22)-v)*.03*dt}
-    draw();if(vis&&(!calmo||x0!==null||Math.abs(v)>.01))go()};
-  const go=()=>{if(!raf)raf=requestAnimationFrame(loop)};
-  st.addEventListener('pointerdown',e=>{x0=e.clientX;v=0;try{st.setPointerCapture(e.pointerId)}catch{}go()});
-  st.addEventListener('pointermove',e=>{if(x0===null)return;const d=(e.clientX-x0)*.32;a+=d;v=Math.max(-6,Math.min(6,d));x0=e.clientX});
-  ['pointerup','pointercancel'].forEach(n=>st.addEventListener(n,()=>{x0=null;go()}));
-  draw();
+  cores.forEach((b,i)=>b.addEventListener('click',()=>troca(i,true)));
+  const auto=calmo?0:setInterval(()=>{if(vis&&!mexeu&&!document.hidden)troca((atual+1)%cores.length)},2800);
   const alvo=document.querySelectorAll('.rv'),anima=[$('graf'),$('fone')];
   if('IntersectionObserver' in window){
     const seen=new Set(), io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('bar').classList.toggle('on',!seen.size)});
     [...document.querySelectorAll('main .btn'),$('cta')].forEach(e=>io.observe(e));
-    new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis)go()}).observe(st);
+    new IntersectionObserver(([e])=>{vis=e.isIntersecting}).observe(sala);
     const ap=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(anima.includes(e.target)?'vai':'on');ap.unobserve(e.target)}}),{threshold:.25});
     [...alvo,...anima].forEach(e=>ap.observe(e));
   }else{alvo.forEach(e=>e.classList.add('on'));anima.forEach(e=>e.classList.add('vai'))}
-  go();
 }
 </script>
 </body>
