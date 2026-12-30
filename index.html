@@ -39,7 +39,7 @@ a:focus-visible,input:focus-visible,summary:focus-visible,.dia:focus-visible{out
 .when::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#ff3b44;animation:vivo 1.6s ease-out infinite}
 @keyframes vivo{0%{box-shadow:0 0 0 0 #ff3b44aa}100%{box-shadow:0 0 0 12px #ff3b4400}}
 h1{font-size:clamp(33px,11.3vw,74px);line-height:1.17}h1 span{display:block}h1 .b{color:var(--sun)}
-.lead{font-size:16px;line-height:1.45;margin-top:10px;max-width:27em}
+.lead b{display:block;font-weight:800;font-size:clamp(17px,4.9vw,23px);white-space:nowrap;line-height:1.3;margin-bottom:2px}.lead{text-wrap:balance;font-size:15px;line-height:1.45;margin-top:10px;max-width:27em}
 .sala{width:100%;margin:12px 0 16px}
 .tela3{position:relative;aspect-ratio:900/622;border-radius:16px;overflow:hidden;background:#2a2320;box-shadow:0 22px 60px #000a;isolation:isolate}
 .tela3 img,.novo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.novo{background-size:cover;clip-path:inset(0 100% 0 0)}
@@ -122,7 +122,7 @@ footer{background:#0f0b0b;color:#fff;font-size:15px;line-height:1.5}.rod{display
   <img class="lg" src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375">
   <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
   <h1 id="title"><span>Lançamentos 2027</span> <span class="b">só no grupo</span></h1>
-  <p class="lead" id="lead">Veja antes, com ofertas exclusivas. O público geral só vê no dia 21.</p>
+  <p class="lead" id="lead"><b>Veja antes da live, no grupo</b>Com ofertas exclusivas. O público geral só vê no dia 21.</p>
   <div class="sala" id="sala">
     <div class="tela3" id="tela3"><img class="base" id="base" src="sala-gran-calacata.jpg" alt="Sala com o piso escolhido" width="900" height="622" fetchpriority="high"><div class="novo" id="novo" aria-hidden="true"></div>
       <div class="cob" id="cob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.500" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Piso 2027</b><span>Só aparece no grupo</span></div>
@@ -189,7 +189,7 @@ footer{background:#0f0b0b;color:#fff;font-size:15px;line-height:1.5}.rod{display
 
 <section class="end" id="final"><div class="in">
   <h2>Veja o piso de 2027 <span>antes de todo mundo</span></h2>
-  <p>Ele já vai estar no grupo. Para o público geral, faltam:</p>
+  <p>Veja antes da live, no grupo. Para o público geral, faltam:</p>
   <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
   <a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a>
 </div></section>
