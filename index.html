@@ -61,40 +61,8 @@ h1{font-size:clamp(33px,11.3vw,74px);line-height:1.17}h1 span{display:block}h1 .
  .ban .sala{grid-column:2;grid-row:1/-1;align-self:center;justify-self:stretch;margin:0}.cores{gap:12px;max-width:560px;margin:auto}.dica{text-align:center}
 }
 
-.cat{background:#fff}.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px;perspective:1400px}
-.pi{position:relative;display:block;border-radius:14px;overflow:hidden;background:#222;color:#fff;text-decoration:none;isolation:isolate}.pi img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.nm{position:absolute;inset:auto 0 0;padding:52px 14px 13px;font-size:14px;line-height:1.35;font-weight:700;background:linear-gradient(#0000,#000d)}.nm b{display:block;font:400 25px/1.2 Anton,Impact,sans-serif}
-.js .pi.rv{transform:translateY(50px) rotateX(-14deg)}.js .pi.rv.on{transform:none}
-@media(hover:hover){.pi:hover img{transform:scale(1.07)}}
-@media(max-width:860px){.gr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(max(20px,4vw)*-1);padding-inline:max(20px,4vw);perspective:none;margin-top:24px}.gr::-webkit-scrollbar{display:none}.pi{flex:none;width:68vw;max-width:300px;scroll-snap-align:center}.js .pi.rv{opacity:1;transform:none}}
-.preco{background:var(--sun)}
-.ofs{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,5vw,70px);margin-top:36px;align-items:end}
-.of p{font-weight:700}.of .de{font-size:22px}.of .de s{text-decoration-thickness:3px;text-decoration-color:var(--red)}
-.of{margin-top:22px}.of .por{font:400 clamp(100px,30vw,190px)/.95 Anton,Impact,sans-serif;color:var(--red);display:flex;align-items:flex-start;letter-spacing:-.01em}
-.of .por small{font-size:.26em;line-height:1.3;margin-right:.18em}.of .por sup{font-size:.42em;line-height:1.05;vertical-align:0}
-.of.m .por{font-size:clamp(64px,17vw,120px);color:var(--ink)}
-.of .q{border-top:3px solid var(--ink);padding-top:12px;margin-top:12px}
-.fonte{font-size:14px;margin-top:18px;max-width:46em}
-@media(max-width:720px){.ofs{grid-template-columns:minmax(0,1fr)}}
-
-.conta{background:var(--sun)}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,84px);align-items:center}
-@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
-.met{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;margin-top:28px}.met output{flex:none;white-space:nowrap;margin-left:12px;font:400 40px/1 Anton,Impact,sans-serif}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:4px 0 0;cursor:pointer}
-input::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--red) var(--p,22%),#0003 var(--p,22%))}
-input::-moz-range-track{height:10px;border-radius:9px;background:#0003}input::-moz-range-progress{height:10px;border-radius:9px;background:var(--red)}
-input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 2px 10px #0006}
-input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 2px 10px #0006}
-.bars{display:grid;grid-template-columns:1fr 1fr;gap:18px;height:210px;margin-top:10px;border-bottom:3px solid var(--ink)}
-.bar1{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;height:100%}
-.bar1 b{font:400 clamp(24px,6.6vw,38px)/1.2 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
-.bar1 i{display:block;height:0;background:#0f0b0b;border-radius:8px 8px 0 0;transition:height 1.1s cubic-bezier(.2,.8,.2,1)}
-.bar1:last-child i{background:var(--red);transition-delay:.25s}.vai .bar1 i{height:150px}.vai .bar1:last-child i{height:90px}
-.leg{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:center;font-size:15px;line-height:1.35;font-weight:700;padding-top:10px}
-.eco{margin-top:26px;font-weight:800;font-size:19px;line-height:1.3}.eco b{display:block;font:400 clamp(54px,14vw,86px)/1.1 Anton,Impact,sans-serif;color:var(--red);font-variant-numeric:tabular-nums}
-
-.gru{background:linear-gradient(170deg,#b3121a,#6d0b11);color:#fff}
+main{background:#0f0b0b;color:#fff}.duo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(30px,6vw,84px);align-items:center}@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}.gru h2,.gru .sub{text-align:center}}@media(min-width:821px){.gru .sub{margin-inline:0}}.cab,.duv h2,.end{text-align:center}.sub{margin-inline:auto}
+.gru{background:radial-gradient(70% 60% at 50% 0,#6d0b11,#0f0b0b);color:#fff}
 .aju{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;border-radius:20px 20px 0 0;background:#fff;color:var(--ink)}.aju::backdrop{background:#000a}.aju>div{padding:24px 20px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:12px;text-align:center}.aju h2{font-size:29px}
 .aju button{font:inherit;font-weight:800;min-height:54px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.aju button.x{border:0;min-height:44px;text-decoration:underline}
 @media(min-width:720px){.aju{margin:auto;border-radius:20px}}
@@ -103,7 +71,7 @@ input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(
 .gan h3{color:var(--sun)}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}.vs>div{border-radius:14px;padding:18px 16px}.vs h3{font:400 24px/1.2 Anton,Impact,sans-serif;margin-bottom:8px}
 .vs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;line-height:1.35;font-weight:700}.vs li{padding-left:24px;position:relative}.vs li::before{position:absolute;left:0;top:0;font-weight:800}
-.sim{background:var(--sun);color:var(--ink)}.sim li::before{content:"✓"}.nao{background:#0f0b0b99;color:#f1e6e6}.nao li::before{content:"✕"}
+.sim{background:var(--sun);color:var(--ink)}.sim li::before{content:"✓"}.nao{background:#1f1717;color:#f1e6e6}.nao li::before{content:"✕"}
 .fone{max-width:330px;width:100%;margin:auto;border-radius:34px;padding:10px;background:#2b2525;box-shadow:0 30px 60px #0007;transform:perspective(1000px) rotateY(-9deg) rotateX(3deg)}
 .tela{background:#efe7de;color:#111;border-radius:25px;overflow:hidden;min-height:440px}
 .tp{background:#075e54;color:#fff;display:flex;gap:10px;align-items:center;padding:14px;font-weight:700;font-size:15px;line-height:1.25}.tp img{width:38px;border-radius:50%;background:#fff}
@@ -111,21 +79,41 @@ input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(
 .bal{background:#fff;border-radius:4px 14px 14px;padding:10px 12px;margin:10px 34px 0 12px;font-size:14.5px;line-height:1.42;box-shadow:0 1px 2px #0003}.bal b{display:block}.bal time{display:block;text-align:right;font-size:11px;color:#666}
 .js .bal{opacity:0;transform:translateY(16px) scale(.94);transform-origin:0 0}.js .vai .bal{opacity:1;transform:none;transition:.45s cubic-bezier(.2,1.2,.4,1)}.js .vai .bal:nth-of-type(2){transition-delay:.9s}.js .vai .bal:nth-of-type(3){transition-delay:1.8s}
 
-.loja{background:#fff}.loja video{width:100%;max-width:310px;margin:auto;aspect-ratio:9/16;border-radius:18px;background:#000;object-fit:cover;box-shadow:0 18px 44px #0004}
-.num{display:flex;flex-wrap:wrap;gap:18px 40px;margin-top:28px}.num div{font-weight:700;font-size:15px;line-height:1.3}.num b{display:block;font:400 52px/1.1 Anton,Impact,sans-serif;color:var(--red)}
-.dia{display:flex;gap:14px;margin-top:44px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding-inline:max(20px,calc((100vw - 1120px)/2 + 4vw))}.dia::-webkit-scrollbar{display:none}.dia img{flex:none;width:min(68vw,270px);height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;scroll-snap-align:center}
 
-.duv{background:#f4f1f0}.duv details{border-bottom:2px solid #cfc8c6}.duv summary{cursor:pointer;list-style:none;font-weight:800;font-size:18px;line-height:1.35;padding:18px 40px 18px 0;position:relative}
-.duv summary::-webkit-details-marker{display:none}.duv summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:30px;line-height:1.3;color:var(--red)}.duv [open] summary::after{content:"–"}
-.duv details p{padding:0 0 20px;max-width:40em}.duv a{color:#a40f16;font-weight:700}.duv .li{margin-top:22px}
-
-.end{background:var(--red);color:#fff;text-align:center}.end p{margin:14px auto 0;max-width:30em}
-.count{display:flex;gap:10px;margin:28px auto;width:100%;max-width:440px}.count div{flex:1;border-top:2px solid #ffffff80;padding:8px 4px 0;font-size:14px}.count b{display:block;font:400 38px/1.15 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
-footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer p{padding:12px 16px}footer .ass{background:var(--sun);color:var(--ink);padding:0;white-space:nowrap;font-size:clamp(10px,2.75vw,14px)}footer .ass a{display:block;padding:9px 4px;color:inherit;text-decoration:none;line-height:1.4}footer .ass b:first-of-type{font-family:Georgia,'Times New Roman',serif;font-size:1.1em}
+.cat{padding-inline:0}.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px auto 0;max-width:1120px;padding-inline:max(20px,4vw)}
+.pi{position:relative;display:block;border-radius:14px;overflow:hidden;background:#222;color:#fff;text-decoration:none;isolation:isolate}.pi img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.nm{position:absolute;inset:auto 0 0;padding:52px 14px 13px;font-size:14px;line-height:1.35;font-weight:700;background:linear-gradient(#0000,#000d)}.nm b{display:block;font:400 25px/1.2 Anton,Impact,sans-serif}
+@media(hover:hover){.pi:hover img{transform:scale(1.07)}}
+.fonte{font-size:13px;line-height:1.5;color:#c9bcbc;text-align:center;margin-top:20px}
+@media(max-width:860px){.gr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:24px}.gr::-webkit-scrollbar{display:none}.pi{flex:none;width:64vw;max-width:290px;scroll-snap-align:center}.js .pi.rv{opacity:1;transform:none}.nm b{font-size:22px}}
+.conta{padding-top:0}.caixa{background:var(--sun);color:var(--ink);border-radius:22px;padding:clamp(24px,4vw,46px);display:grid;grid-template-columns:1fr 1.15fr;gap:20px clamp(26px,5vw,64px);align-items:center}
+.caixa .fonte{grid-column:1/-1;color:#3d3303;margin:4px 0 0}.de{font-weight:700;margin-top:14px}.de s{text-decoration-thickness:2px;text-decoration-color:var(--red)}
+.por{font:400 clamp(92px,27vw,150px)/1 Anton,Impact,sans-serif;color:var(--red);display:flex;align-items:flex-start;margin-top:4px}.por small{font-size:.28em;line-height:1.35;margin-right:.14em}.por sup{font-size:.42em;line-height:1.1;vertical-align:0}.por em{font:800 17px/1 Montserrat,Arial,sans-serif;color:var(--ink);align-self:flex-end;margin:0 0 .9em -1.6em}
+.met{display:flex;justify-content:space-between;align-items:baseline;font-weight:800}.met output{flex:none;font:400 34px/1 Anton,Impact,sans-serif}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:4px 0 0;cursor:pointer}
+input::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--red) var(--p,22%),#0003 var(--p,22%))}
+input::-moz-range-track{height:10px;border-radius:9px;background:#0003}input::-moz-range-progress{height:10px;border-radius:9px;background:var(--red)}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 2px 10px #0006}
+input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 2px 10px #0006}
+.hb{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 12px;align-items:center;font-weight:700;font-size:15px;margin-top:8px}.hb i{height:26px;border-radius:7px;background:var(--ink);width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}.hb .b2{background:var(--red);transition-delay:.25s}.vai .hb .b1{width:100%}.vai .hb .b2{width:60%}.hb b{font:400 22px/1 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.eco{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:2px solid #0f0b0b;margin-top:18px;padding-top:12px;font-weight:800;line-height:1.25}.eco b{font:400 clamp(36px,9.800vw,54px)/1 Anton,Impact,sans-serif;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.caixa{grid-template-columns:minmax(0,1fr)}}
+.loja{padding-top:0}.fach{position:relative;max-width:1400px;margin:auto}.fach img{width:100%;height:clamp(300px,42vw,520px);object-fit:cover;object-position:50% 34%;filter:brightness(.82);-webkit-mask:linear-gradient(#0000,#000b 34%,#000 52%,#0000);mask:linear-gradient(#0000,#000b 34%,#000 52%,#0000)}.fach h2{position:absolute;inset:auto 20px 10px;text-align:center}
+.num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:720px;margin:14px auto 0;text-align:center}.num div{font-weight:700;font-size:clamp(12.500px,3.400vw,16px);line-height:1.3;padding:4px 6px}.num div+div{border-left:1px solid #ffffff33}.num b{display:block;font:400 clamp(32px,9.500vw,54px)/1.2 Anton,Impact,sans-serif;color:var(--sun);white-space:nowrap}
+.lv{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:16px;margin-top:34px;align-items:stretch}.lv video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;object-fit:cover}
+.dia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr 1fr;gap:12px;min-height:0}.dia img{width:100%;height:100%;object-fit:cover;border-radius:14px;min-height:0}
+@media(min-width:761px){.lv{height:498px}.lv video{height:100%}}
+@media(max-width:760px){.lv{grid-template-columns:minmax(0,1fr);gap:18px}.lv video{max-width:270px;margin:auto}.dia{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(max(20px,4vw)*-1);padding-inline:max(20px,4vw)}.dia::-webkit-scrollbar{display:none}.dia img{flex:none;width:44vw;height:58vw;scroll-snap-align:start}}
+.duv{padding-top:0}.duv .in{max-width:760px}.duv .li{margin-top:22px;display:grid;gap:10px}.duv details{background:#1f1717;border-radius:14px;padding:0 18px}.duv summary{cursor:pointer;list-style:none;font-weight:800;font-size:17px;line-height:1.35;padding:17px 34px 17px 0;position:relative}.duv summary::-webkit-details-marker{display:none}.duv summary::after{content:"";position:absolute;right:4px;top:50%;width:10px;height:10px;border:solid var(--sun);border-width:0 3px 3px 0;transform:translateY(-70%) rotate(45deg);transition:transform .25s}.duv [open] summary::after{transform:translateY(-20%) rotate(225deg)}.duv details p{padding:0 0 18px;color:#e4dada}
+.end{background:radial-gradient(80% 120% at 50% 100%,#b3121a,#4b090d 55%,#0f0b0b)}.end h2 span{display:block;color:var(--sun)}.end p{margin:12px auto 0;max-width:30em}
+.count{display:flex;gap:10px;margin:24px auto;width:100%;max-width:440px}.count div{flex:1;background:#0f0b0b80;border-radius:12px;padding:10px 4px;font-size:13px;font-weight:700}.count b{display:block;font:400 34px/1.2 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
+footer{background:#0f0b0b;color:#fff;font-size:15px;line-height:1.5}.rod{display:flex;align-items:center;justify-content:space-between;gap:20px 34px;padding-block:32px}.rod img{width:74px;height:auto;border-radius:10px}.rod b{display:block}.rod p{color:#d8cccc}.rod b{color:#fff}.lk{display:flex;gap:10px}.lk a{color:#fff;font-weight:800;text-decoration:none;border:2px solid #ffffff59;border-radius:10px;padding:10px 16px}
+@media(max-width:820px){.rod{flex-direction:column;text-align:center;gap:16px}}
+.ass{background:var(--sun);color:var(--ink);white-space:nowrap;font-size:clamp(10px,2.750vw,14px);text-align:center}.ass a{display:block;padding:10px 4px;color:inherit;text-decoration:none;line-height:1.4}.ass b:first-of-type{font-family:Georgia,'Times New Roman',serif;font-size:1.1em}
 .bar{position:fixed;z-index:9;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 20px #0003;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
 .bar.on{transform:none;visibility:visible}.bar .btn{min-height:54px;max-width:none}
 @media(min-width:721px){.bar{display:none}}
-.fim .cat,.fim .preco,.fim .conta,.fim .gru,.fim .end,.fim .bar{display:none}
+.fim .cat,.fim .conta,.fim .gru,.fim .end,.fim .bar{display:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -159,56 +147,56 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
     <div class="bal"><b>Nato Porcelanato</b>🔴 Estamos ao vivo! Toque no link para assistir.<time>19:00</time></div></div>
   </div></div>
 </div><div class="in mid"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div></section>
-<section class="cat" id="modelos"><div class="in">
-  <h2>Qual desses combina com a sua casa?</h2>
-  <p class="sub">Estes são alguns estilos. As novidades de 2027 estão no grupo.</p>
+<section class="cat" id="modelos"><div class="in cab">
+  <h2>Qual combina com a sua casa?</h2>
+  <p class="sub">Alguns estilos para você se inspirar. As novidades de 2027 estão no grupo.</p></div>
   <div class="gr"><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-damasco.jpg" alt="Sala com parede em porcelanato branco, cinza e dourado" width="640" height="800" loading="lazy"><span class="nm"><b>Damasco</b>61x116 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-calacata-gold.jpg" alt="Sala com piso branco de veios dourados" width="640" height="800" loading="lazy"><span class="nm"><b>Calacata Gold</b>82x82 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-marmo-nero.jpg" alt="Sala com piso preto de veios claros" width="640" height="800" loading="lazy"><span class="nm"><b>Marmo Nero</b>82x82 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-onix-gold.jpg" alt="Sala com piso ônix claro e brilhante" width="640" height="800" loading="lazy"><span class="nm"><b>Ônix Gold</b>82x82 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-gran-calacata.jpg" alt="Sala com piso branco de veios escuros" width="640" height="800" loading="lazy"><span class="nm"><b>Gran Calacata</b>82x82 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-evok.jpg" alt="Banheiro com parede marrom de veios claros" width="640" height="800" loading="lazy"><span class="nm"><b>Evok</b>61x116 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-crema-valencia.jpg" alt="Quarto com piso creme de veios suaves" width="640" height="800" loading="lazy"><span class="nm"><b>Crema Valência</b>73x73 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-organic-blue.jpg" alt="Sala com parede azul e dourada" width="640" height="800" loading="lazy"><span class="nm"><b>Organic Blue</b>61x116 cm · Polido</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-matte-montreal.jpg" alt="Sala com piso cinza cimento" width="640" height="800" loading="lazy"><span class="nm"><b>Matte Montreal</b>82x82 cm · Acetinado</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-travertino.jpg" alt="Sala com parede e piso travertino bege" width="640" height="800" loading="lazy"><span class="nm"><b>Travertino</b>90x90 cm · Acetinado</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-matte-aroeira.jpg" alt="Varanda com piso que imita madeira" width="640" height="800" loading="lazy"><span class="nm"><b>Matte Aroeira</b>61x116 cm · Acetinado</span></a><a class="pi rv" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><img src="cat-r7018.jpg" alt="Área externa com piso tipo deck de madeira" width="640" height="800" loading="lazy"><span class="nm"><b>Deck R7018</b>70x70 cm · Antiderrapante</span></a></div>
-  <p class="fonte">Referências do catálogo da Rocha Cerâmica, em ambientes ilustrativos. Consulte a loja sobre os modelos disponíveis.</p>
-</div><div class="in mid"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div></section>
+  <p class="fonte in">Referências do catálogo da Rocha Cerâmica, em ambientes ilustrativos. Consulte a loja sobre os modelos disponíveis.</p>
+</section>
 
-<section class="conta" id="conta"><div class="in duo">
-  <div><h2>Quando a Nato baixa o preço, baixa de verdade</h2>
-    <div class="of"><p class="de">Piso polido, de <s>R$ 49,90</s> a partir de</p><p class="por"><small>R$</small>29<sup>,90</sup></p></div>
-    <p class="fonte">Preço do m² na promoção de dezembro de 2026, publicada no Instagram da Nato. Os preços do dia 21 serão mostrados na live.</p></div>
-  <div id="graf">
-    <div class="met"><label for="m2">Quantos metros tem sua obra?</label><output id="mo" for="m2">60 m²</output></div>
+<section class="conta" id="conta"><div class="in"><div class="caixa rv">
+  <div class="cp"><h2>Oferta da Nato é assim</h2>
+    <p class="de">Piso polido, de <s>R$ 49,90</s> a partir de</p><p class="por"><small>R$</small>29<sup>,90</sup><em>o m²</em></p></div>
+  <div class="cc" id="graf">
+    <div class="met"><label for="m2">Metros da sua obra</label><output id="mo" for="m2">60 m²</output></div>
     <input type="range" id="m2" min="10" max="200" step="5" value="60">
-    <div class="bars" aria-hidden="true"><div class="bar1"><b id="v1">R$ 2.994</b><i></i></div><div class="bar1"><b id="v2">R$ 1.794</b><i></i></div></div>
-    <div class="leg"><span>Antes</span><span>Na promoção</span></div>
-    <p class="eco" aria-live="polite">Diferença no seu bolso<b id="eco">R$ 1.200</b></p></div>
-</div><div class="in mid"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div></section>
+    <div class="hb"><span>Antes</span><i class="b1"></i><b id="v1">R$ 2.994</b><span>Na oferta</span><i class="b2"></i><b id="v2">R$ 1.794</b></div>
+    <p class="eco" aria-live="polite"><span>Diferença<br>no seu bolso</span> <b id="eco">R$ 1.200</b></p></div>
+  <p class="fonte">Promoção de dezembro de 2026, publicada no Instagram da Nato. Os preços do dia 21 serão mostrados na live.</p>
+</div></div><div class="in mid"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div></section>
 
-
-<section class="loja" id="loja"><div class="in duo">
-  <video id="video" controls playsinline preload="none" poster="capa.jpg?v=2" aria-label="Vídeo convite da live"><source src="convite.mp4?v=2" type="video/mp4"></video>
-  <div><h2>Loja de verdade, em Sarzedo, há 10 anos</h2>
-    <p class="sub">Porcelanato e cerâmica no atacado e no varejo, para quem constrói ou reforma.</p>
-    <div class="num"><div><b>10</b>anos de história</div><div><b>2</b>lojas</div><div><b>+12 mil</b>seguidores no Facebook</div></div></div>
-</div>
-<div class="dia" id="dia" tabindex="0" role="group" aria-label="Fotos da loja, deslize para o lado">
+<section class="loja" id="loja">
+  <div class="fach"><img src="fachada.jpg" alt="Fachada da loja Nato Porcelanato, Outlet dos Pisos" width="1290" height="1120" loading="lazy"><h2>Loja de verdade, em Sarzedo</h2></div>
+  <div class="in">
+    <div class="num"><div><b>10</b>anos de história</div><div><b>2</b>lojas</div><div><b>12 mil</b>seguem no Facebook</div></div>
+    <div class="lv"><video id="video" controls playsinline preload="none" poster="capa.jpg?v=2" aria-label="Vídeo convite da live"><source src="convite.mp4?v=2" type="video/mp4"></video>
+      <div class="dia" id="dia" tabindex="0" role="group" aria-label="Fotos da loja">
     <img src="cliente1.jpg" alt="Cliente sendo atendido na mesa do showroom" width="660" height="880" loading="lazy">
     <img src="cliente2.jpg" alt="Clientes e equipe conversando na entrada da loja" width="870" height="1160" loading="lazy">
     <img src="cliente3.jpg" alt="Casal olhando os pisos expostos na loja" width="620" height="826" loading="lazy">
     <img src="cliente4.jpg" alt="Pessoas andando pelo pátio da loja, entre pilhas de piso" width="620" height="826" loading="lazy">
     <img src="cliente5.jpg" alt="Vendedor conversando com clientes ao lado das pilhas de piso" width="900" height="1200" loading="lazy">
     <img src="cliente6.jpg" alt="Clientes entre os pallets de piso, na área coberta da loja" width="840" height="1120" loading="lazy">
+  </div></div>
   </div></section>
 
 <section class="duv"><div class="in"><h2>Ficou com dúvida?</h2><div class="li">
   <details><summary>O que chega no grupo?</summary><p>Lançamentos de 2027 e ofertas exclusivas, nas semanas antes da live. Ative as notificações do grupo para ver assim que chegar.</p></details>
-  <details><summary>Preciso pagar para entrar no grupo ou ver a live?</summary><p>Não. Você entra no grupo, recebe o link e assiste.</p></details>
-  <details><summary>Sou pedreiro, arquiteto ou construtor. Posso entrar?</summary><p>Pode. A Nato vende no atacado e no varejo. Se tiver um cliente em obra, chame também.</p></details>
-  <details><summary>Posso ver os pisos na loja antes?</summary><p>Pode. Rodovia MG-040, 700, Vila Satélite, Sarzedo. De segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h. <a href="https://www.google.com/maps/search/?api=1&amp;query=Nato+Porcelanato+Atacado+E+Varejo+Sarzedo&amp;query_place_id=ChIJxYM6I_7GpgARpksNgN5V734" target="_blank" rel="noopener">Ver no mapa</a></p></details>
+  <details><summary>Preciso pagar alguma coisa?</summary><p>Não. Entrar no grupo e ver a live não custa nada, e você sai quando quiser.</p></details>
+  <details><summary>Sou pedreiro ou arquiteto. Posso entrar?</summary><p>Pode. A Nato vende no atacado e no varejo. Se tiver um cliente em obra, chame também.</p></details>
+  <details><summary>Posso ver os pisos na loja antes?</summary><p>Pode. O endereço e o horário estão no fim da página.</p></details>
 </div></div></section>
 
 <section class="end" id="final"><div class="in">
-  <h2>Veja antes de todo mundo</h2>
-  <p>Entre agora no grupo. Faltam para a live:</p>
+  <h2>Veja o piso de 2027 <span>antes de todo mundo</span></h2>
+  <p>Ele já vai estar no grupo. Para o público geral, faltam:</p>
   <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
   <a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a>
 </div></section>
 </main>
-<footer><p>Nato Porcelanato, Outlet dos Pisos. Sarzedo, MG.</p><p class="ass"><a href="https://api.whatsapp.com/send?phone=5531972693879&amp;text=Ol%C3%A1!%20Vi%20o%20site%20da%20Nato%20Porcelanato%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener nofollow">Site criado e desenvolvido por <b>Carraro Design</b> · <b><svg viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;vertical-align:-.25em;margin-right:.3em"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 4 2.500 6.500 6.500 6.500l1-1.800-2.300-1.100-1 1c-1.300-.5-2.200-1.400-2.700-2.700l1-1L10.400 7.100z"/></svg>(31) 97269-3879</b></a></p></footer>
+<footer id="rod"><div class="in rod"><img src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375" loading="lazy">
+  <p><b>Rodovia MG-040, 700</b>Vila Satélite, Sarzedo, MG</p><p><b>Segunda a sexta, 8h às 18h</b>Sábado, 8h às 12h</p>
+  <p class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Nato+Porcelanato+Atacado+E+Varejo+Sarzedo&amp;query_place_id=ChIJxYM6I_7GpgARpksNgN5V734" target="_blank" rel="noopener">Ver no mapa</a><a href="https://www.instagram.com/nato_porcelanato/" target="_blank" rel="noopener">Instagram</a></p></div><p class="ass"><a href="https://api.whatsapp.com/send?phone=5531972693879&amp;text=Ol%C3%A1!%20Vi%20o%20site%20da%20Nato%20Porcelanato%20e%20quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener nofollow">Site criado e desenvolvido por <b>Carraro Design</b> · <b><svg viewBox="0 0 24 24" width="1.25em" height="1.25em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:inline-block;vertical-align:-.25em;margin-right:.3em"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 4 2.500 6.500 6.500 6.500l1-1.800-2.300-1.100-1 1c-1.300-.5-2.200-1.400-2.700-2.700l1-1L10.400 7.100z"/></svg>(31) 97269-3879</b></a></p></footer>
 <dialog class="aju" id="aju" aria-labelledby="ajt"><div><h2 id="ajt">O WhatsApp não abriu?</h2><p>Copie o link e cole no seu WhatsApp ou no navegador do celular.</p>
 <button type="button" id="cop">Copiar o link do grupo</button><button type="button" class="x" id="fec">Já entrei, fechar</button></div></dialog>
 <div class="bar" id="bar"><a class="btn go" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a></div>
@@ -268,7 +256,7 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
   const alvo=document.querySelectorAll('.rv'),anima=[$('graf'),$('fone')];
   if('IntersectionObserver' in window){
     const seen=new Set(), io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('bar').classList.toggle('on',!seen.size)});
-    [...document.querySelectorAll('main .btn'),$('cta')].forEach(e=>io.observe(e));
+    [...document.querySelectorAll('main .btn'),$('cta')].forEach(e=>io.observe(e));io.observe($('rod'));
     new IntersectionObserver(([e])=>{vis=e.isIntersecting}).observe(sala);
     const ap=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(anima.includes(e.target)?'vai':'on');ap.unobserve(e.target)}}),{threshold:.25});
     [...alvo,...anima].forEach(e=>ap.observe(e));
