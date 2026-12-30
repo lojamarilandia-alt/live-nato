@@ -38,39 +38,44 @@ body a.go.btn{background:#25d366;color:#08210f;white-space:nowrap;font-size:clam
 </head>
 <body>
 <style>
-.hero{background:linear-gradient(180deg,var(--red),var(--deep));color:#fff}
-.ban{position:relative;max-width:1400px;margin:auto}
-.ban>.f{width:100%;height:clamp(300px,87vw,560px);object-fit:cover;object-position:50% 30%;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
-.msg{position:relative;margin-top:-96px;padding:0 20px 34px;text-align:center}
-.when{display:inline-block;background:#fff;color:var(--ink);font-weight:800;font-size:17px;line-height:1.3;padding:9px 16px;border-radius:10px;margin-bottom:12px}
-h1 span{display:table;margin:0 auto;padding:.1em .3em .14em;border-radius:12px;line-height:1.08}
-h1{font-size:clamp(28px,9.9vw,60px);white-space:nowrap}
-.lg{display:none;position:absolute;z-index:2;top:16px;left:16px;width:78px;height:auto;border-radius:10px}
-h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top:-2px;transform:rotate(-1.5deg)}
-.hero .btn{background:#fff;color:var(--deep);box-shadow:0 8px 24px #0005;margin-top:26px;width:100%;max-width:440px;min-height:66px;font-size:20px;animation:pulse 2.4s ease-in-out infinite}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(90% 60% at 50% 0,#7d0d13 0,#2a0709 52%,#0f0b0b 100%)}
+.ban{position:relative;max-width:1240px;margin:auto;padding:16px 20px 30px;text-align:center;display:grid;grid-template-columns:minmax(0,1fr)}
+.lg{width:62px;height:auto;border-radius:10px;margin:0 auto 10px}
+.when{display:inline-flex;align-items:center;gap:9px;justify-self:center;font-weight:800;font-size:16px;line-height:1.3;margin-bottom:12px}
+.when::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b44;animation:vivo 1.6s ease-out infinite}
+@keyframes vivo{0%{box-shadow:0 0 0 0 #ff3b44aa}100%{box-shadow:0 0 0 12px #ff3b4400}}
+h1{font-size:clamp(28px,10.4vw,66px);line-height:1.08;white-space:nowrap}h1 span{display:block}h1 .b{color:#ffd21f}
+.stage{--w:118px;--r:205px;position:relative;height:262px;margin:12px -20px 4px;perspective:900px;perspective-origin:50% 22%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,#0000,#000 10% 90%,#0000);mask:linear-gradient(90deg,#0000,#000 10% 90%,#0000)}
+.stage:active{cursor:grabbing}
+.ring{position:absolute;left:50%;top:14px;width:0;height:0;transform-style:preserve-3d;transform:translateZ(calc(var(--r)*-1)) rotateY(var(--a,0deg))}
+.slab{position:absolute;left:calc(var(--w)/-2);top:0;width:var(--w);height:calc(var(--w)*1.5);transform-style:preserve-3d;transform:rotateY(calc(var(--i)*45deg)) translateZ(var(--r))}
+.slab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:3px;pointer-events:none}
+.slab i{position:absolute;inset:0;border-radius:3px;background:linear-gradient(115deg,#fff0 38%,#ffffff59 48%,#fff0 58%) no-repeat;background-size:300% 100%;background-position:calc(var(--g,0)*1%) 0}
+.slab .rf{top:calc(100% + 5px);transform:scaleY(-1);opacity:.3;-webkit-mask:linear-gradient(#0000 55%,#000);mask:linear-gradient(#0000 55%,#000)}
+.hero .btn{width:100%;max-width:440px;min-height:66px;justify-self:center;box-shadow:0 10px 34px #25d36655;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.03)}}
 .note{font-size:15px;margin-top:12px}
-.count{display:flex;gap:10px;margin:22px auto 0;max-width:440px}
-.count div{flex:1;background:#0003;border-radius:10px;padding:8px 4px;text-align:center;font-size:14px}
+.count{display:flex;gap:10px;margin:20px auto 0;width:100%;max-width:440px}
+.count div{flex:1;border-top:2px solid #ffffff40;padding:8px 4px 0;text-align:center;font-size:14px}
 .count b{display:block;font:400 28px/1.15 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
-@media(min-width:860px){
- .ban{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;min-height:600px}
- .ban>.f{order:2;height:100%;object-position:0 40%;-webkit-mask:linear-gradient(90deg,#0000,#000 9%);mask:linear-gradient(90deg,#0000,#000 9%)}
- .lg{display:block;top:28px;left:max(40px,6vw);width:92px}
- .msg{margin:0;padding:150px 0 40px max(40px,6vw);text-align:left;z-index:1}
- h1{font-size:clamp(40px,4.8vw,68px);white-space:nowrap}h1 span{margin-left:0}.count{margin-left:0}
+@media(min-width:900px){
+ .hero{background:radial-gradient(60% 90% at 74% 20%,#8d0f16 0,#2a0709 55%,#0f0b0b 100%)}
+ .ban{grid-template-columns:minmax(0,480px) minmax(0,1fr);grid-template-rows:1fr auto auto auto auto auto auto 1fr;column-gap:30px;min-height:min(720px,92vh);padding:40px;text-align:left}
+ .ban>*{grid-column:1;justify-self:start!important}.lg{width:92px;margin:0 0 20px;align-self:end}.count{margin-left:0}
+ .ban .stage{--w:200px;--r:350px;grid-column:2;grid-row:1/-1;justify-self:stretch!important;align-self:center;height:500px;margin:0;perspective:1300px}
+ .ring{top:50px}h1{font-size:clamp(48px,5.4vw,66px);margin-bottom:26px}
 }
+/* entrada suave ao rolar */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.on{opacity:1;transform:none}
 </style>
 <header class="hero"><div class="ban">
   <img class="lg" src="logo.png" alt="Nato Porcelanato, Outlet dos Pisos" width="356" height="375">
-  <img class="f" src="fachada.jpg" alt="Fachada da loja Nato Porcelanato, Outlet dos Pisos" width="1290" height="1120" fetchpriority="high">
-  <div class="msg">
-    <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
-    <h1 id="title"><span class="a">Mais de 30 modelos</span> <span class="b">condições de outlet</span></h1>
-    <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a>
-    <p class="note" id="note">Toque no botão, o WhatsApp abre e você entra no grupo. Sem cadastro.</p>
-    <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
-  </div>
+  <p class="when" id="when">1ª live: 21 de janeiro, às 19h</p>
+  <h1 id="title"><span class="a">Mais de 30 modelos</span> <span class="b">condições de outlet</span></h1>
+  <div class="stage" id="stage" role="img" aria-label="Vitrine giratória com oito porcelanatos do showroom da Nato"><div class="ring" id="ring"><div class="slab" style="--i:0"><img src="piso-dourado.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-dourado.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:1"><img src="piso-preto.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-preto.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:2"><img src="piso-carrara.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-carrara.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:3"><img src="piso-cobre.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-cobre.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:4"><img src="piso-verde.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-verde.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:5"><img src="piso-calacata.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-calacata.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:6"><img src="piso-marrom.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-marrom.jpg" alt="" width="400" height="600"></div><div class="slab" style="--i:7"><img src="piso-cinza.jpg" alt="" width="400" height="600"><i></i><img class="rf" src="piso-cinza.jpg" alt="" width="400" height="600"></div></div></div>
+  <a class="btn go" id="cta" href="https://chat.whatsapp.com/JjYwXaxK8FfBZ4f2W1U4uQ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/><path d="M8.500 10.500h7M8.500 13.500h4.500"/></svg><span>Entrar no grupo do WhatsApp</span></a>
+  <p class="note" id="note">Toque no botão, o WhatsApp abre e você entra no grupo. Sem cadastro.</p>
+  <div class="count" id="count" role="timer" aria-label="Contagem regressiva para a live"><div><b id="d">–</b>dias</div><div><b id="h">–</b>horas</div><div><b id="m">–</b>min</div><div><b id="s">–</b>seg</div></div>
 </div></header>
 
 <main>
@@ -94,14 +99,14 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 </div></section>
 
 <style>
-.shop{background:var(--ink);color:#fff;padding-block:clamp(44px,6vw,80px)}
+.shop{background:#0f0b0b;color:#fff;padding-bottom:clamp(44px,6vw,80px)}.fac{width:100%;height:clamp(280px,42vw,520px);object-fit:cover;object-position:50% 32%;-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000);margin-bottom:10px}
 .shop p{margin-top:12px}.shop p a{color:#fff;font-weight:700;text-underline-offset:4px;display:inline-block;padding:10px 18px 10px 0}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}.top video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#000;cursor:pointer}@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}}
 .pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .pics img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
 @media(max-width:720px){.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 </style>
-<section class="shop" id="loja"><div class="in">
+<section class="shop" id="loja"><img class="fac" src="fachada.jpg" alt="Fachada da loja Nato Porcelanato, Outlet dos Pisos" width="1290" height="1120" loading="lazy"><div class="in">
   <div class="top"><div><h2>Escolha seu piso com quem tem loja de verdade</h2>
   <p>Nato Porcelanato, Outlet dos Pisos. Rodovia MG-040, 700, Vila Satélite, Sarzedo, na Grande BH. Aberta de segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h. Mais de 12 mil pessoas já seguem a Nato no Facebook.</p></div>
   <video id="tour" muted loop playsinline preload="none" poster="loja.jpg" tabindex="0" aria-label="Passeio pelo showroom, com os textos: mais de 30 modelos, ao vivo, 21 de janeiro, às 19h. Toque para pausar ou continuar."><source src="loja.mp4?v=2" type="video/mp4"></video></div>
@@ -117,7 +122,7 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
 <style>
 .who{padding-block:clamp(44px,6vw,80px)}
 .who .lead{margin-top:14px;max-width:38em;font-size:19px}
-.dia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.dia img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px}@media(max-width:720px){.dia{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.dia{display:flex;gap:14px;margin-top:20px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(max(20px,4vw)*-1);padding-inline:max(20px,4vw)}.dia::-webkit-scrollbar{display:none}.dia img{flex:none;width:min(68vw,270px);height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;scroll-snap-align:center}
 .who h3{font:800 22px/1.3 Montserrat,Arial,sans-serif;margin:44px 0 0}
 .who ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .who li{border-top:4px solid var(--red);padding-top:14px}
@@ -128,7 +133,7 @@ h1 .a{background:var(--ink)}h1 .b{background:#ffd21f;color:var(--ink);margin-top
   <h2>Nato Porcelanato: 10 anos de história</h2>
   <p class="lead">Somos um outlet de pisos em Sarzedo, na Grande BH. Há 10 anos vendemos porcelanato e cerâmica no atacado e no varejo, para quem constrói, reforma ou trabalha com obra.</p>
   <h3>A loja no dia a dia</h3>
-  <div class="dia">
+  <div class="dia" id="dia" tabindex="0" role="group" aria-label="Fotos da loja, deslize para o lado">
     <img src="cliente1.jpg" alt="Cliente sendo atendido na mesa do showroom" width="660" height="880" loading="lazy">
     <img src="cliente2.jpg" alt="Clientes e equipe conversando na entrada da loja" width="870" height="1160" loading="lazy">
     <img src="cliente3.jpg" alt="Casal olhando os pisos expostos na loja" width="620" height="826" loading="lazy">
@@ -194,6 +199,35 @@ footer{background:var(--ink);color:#fff;text-align:center;font-size:14px}footer 
   v.addEventListener('click',flip);
   v.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
   new IntersectionObserver(([e])=>{e.isIntersecting&&!off?play():v.pause()},{threshold:.4}).observe(v);
+}
+</script>
+<script>
+{
+  document.documentElement.classList.add('js');
+  const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Vitrine 3D: gira sozinha, e o dedo ou o mouse também giram.
+  const st=document.getElementById('stage'),ring=document.getElementById('ring'),sl=[...ring.children];
+  let a=-12,v=calmo?0:.22,x0=null,vis=true,raf=0,last=0;
+  const draw=()=>{
+    ring.style.setProperty('--a',a+'deg');
+    sl.forEach((e,i)=>{const c=Math.cos((a+i*45)*Math.PI/180),k=Math.sin((a+i*45)*Math.PI/180);
+      e.style.filter=`brightness(${(.62+.46*Math.max(-.6,c)).toFixed(3)})`;e.style.setProperty('--g',(50+k*90).toFixed(1))});
+  };
+  const loop=t=>{raf=0;const dt=Math.min(3,(t-last)/16.7||1);last=t;
+    if(x0===null){a+=v*dt;v+=((calmo?0:.22)-v)*.03*dt}
+    draw();if(vis&&(!calmo||x0!==null||Math.abs(v)>.01))go()};
+  const go=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+  st.addEventListener('pointerdown',e=>{x0=e.clientX;v=0;try{st.setPointerCapture(e.pointerId)}catch{}go()});
+  st.addEventListener('pointermove',e=>{if(x0===null)return;const d=(e.clientX-x0)*.32;a+=d;v=Math.max(-6,Math.min(6,d));x0=e.clientX});
+  ['pointerup','pointercancel'].forEach(n=>st.addEventListener(n,()=>{x0=null;go()}));
+  draw();
+  const alvo=document.querySelectorAll('.how .v,.how h2,.how li,.top>*,.pics img,.who h2,.who .lead,.who li,.end h2,.end p');
+  if('IntersectionObserver' in window&&!calmo){
+    new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis)go()}).observe(st);
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    alvo.forEach(e=>{e.classList.add('rv');io.observe(e)});
+  }
+  go();
 }
 </script>
 </body>
